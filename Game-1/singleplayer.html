@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dash Game — Single Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="hud">
+      <div class="score">Score: <span id="score">0</span></div>
+      <div class="info">High: <span id="high">0</span></div>
+    </div>
+
+    <div class="game-panel" style="position:relative;">
+      <canvas id="game" width="880" height="400"></canvas>
+
+      <!-- overlay hidden by default -->
+      <div id="overlay" class="overlay" style="display:none; z-index:50; width:320px;">
+        <h2>Game Over!</h2>
+        <p id="finalText">Your score: 0</p>
+        <div class="overlay-buttons">
+          <button id="restart" class="btn2">Restart</button>
+          <button id="home" class="small-btn">Home</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-line">Controls: Press <strong>Space</strong> to jump</div>
+  </div>
+
+  <script src="singleplayer.js"></script>
+</body>
+</html>
